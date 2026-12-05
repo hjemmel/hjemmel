@@ -124,7 +124,7 @@
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="247.49625906109358" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="247.49625906109358" y="0" width="54.02643437672186" height="8" fill="#6e4a7e"/>
+                    <rect mask="url(#languages-bar)" x="247.49625906109358" y="0" width="54.02643437672186" height="8" fill="#8847B9"/>
                     <rect mask="url(#languages-bar)" x="301.52269343781546" y="0" width="43.42316679669633" height="8" fill="#3178c6"/>
                     <rect mask="url(#languages-bar)" x="344.94586023451177" y="0" width="31.40765300129775" height="8" fill="#3572A5"/>
                     <rect mask="url(#languages-bar)" x="376.35351323580954" y="0" width="25.316545024479634" height="8" fill="#b07219"/>
@@ -141,7 +141,7 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#6e4a7e" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                            <path fill="#8847B9" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Elixir
                     </div>
